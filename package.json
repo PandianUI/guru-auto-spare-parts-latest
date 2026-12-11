@@ -1,0 +1,14 @@
+{
+  "name": "guru-auto-spare-parts",
+  "version": "8.11.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "reset-admin": "node --env-file-if-exists=.env server.mjs --reset-admin",
+    "test": "node --test test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
